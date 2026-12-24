@@ -46,7 +46,15 @@ main{max-width:1250px;margin:auto;padding:26px 20px 70px}.hero{display:grid;grid
 <div class="row"><div><h2>مسارك التعليمي</h2><p class="muted" id="dashGreeting">ابدأ بإكمال درس ثم عد إلى هذه اللوحة لمتابعة تقدمك.</p></div><span class="notice" id="dashLevel">المستوى: مبتدئ</span></div>
 <div class="progress"><div id="dashProgressBar"></div></div>
 <div class="dash-actions"><button data-go="learn">متابعة الدروس</button><button data-go="projects">استكشاف المشاريع</button><button id="dashExport">تصدير تقدمي</button><button id="dashImport">استيراد نسخة احتياطية</button><input id="importProgressFile" type="file" accept="application/json,.json" hidden></div>
-<div class="status-note">تنبيه تقني: هذه النسخة تحفظ التقدم واسم العرض محلياً في المتصفح فقط. لا توجد حتى الآن حسابات حقيقية أو قاعدة بيانات سحابية أو مزامنة بين الأجهزة.</div>
+<div class="glass" style="margin-top:14px">
+<h2>الحساب والمزامنة السحابية</h2>
+<p class="muted">أنشئ حساباً أو سجّل الدخول لمزامنة تقدم الدروس ونتائج الاختبارات بين أجهزتك.</p>
+<div class="profile-row"><label for="authEmail">البريد الإلكتروني</label><input id="authEmail" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com"></div>
+<div class="profile-row" style="margin-top:9px"><label for="authPassword">كلمة المرور</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" placeholder="8 أحرف على الأقل"></div>
+<div class="dash-actions"><button class="primary" id="signInBtn">تسجيل الدخول</button><button id="signUpBtn">إنشاء حساب</button><button id="signOutBtn" hidden>تسجيل الخروج</button><button id="syncNowBtn">مزامنة الآن</button></div>
+<p class="notice" id="authStatus" role="status" aria-live="polite">جارٍ تهيئة الاتصال الآمن…</p>
+</div>
+<div class="status-note">يمكنك متابعة التعلم دون حساب؛ عند تسجيل الدخول تتم مزامنة تقدم الدروس ونتائج الاختبارات مع حسابك. احتفظ بنسخة احتياطية دورية من بياناتك.</div>
 </div></section>
 \n<section id="learn" class="section"><div class="section-head"><div class="eyebrow">LEARNING PATH</div><h1>تعلّم بالترتيب، وطبّق باستمرار.</h1><p class="muted">ابحث عن درس، افتحه، ثم علّمه كمكتمل بعد فهمه وتجربة فكرته.</p></div><div class="lesson-layout"><aside class="glass"><div class="lesson-tools"><input id="lessonSearch" type="search" placeholder="ابحث في الدروس…" aria-label="البحث في الدروس"><span class="notice" id="lessonCount">12 درساً</span></div><div class="lesson-list" id="lessonList"></div></aside><article class="glass lesson-content" id="lessonContent" aria-live="polite"></article></div></section>
 <section id="lab" class="section"><div class="eyebrow">VIRTUAL CIRCUIT LAB</div><h1>مختبر المحاكاة</h1><p class="muted">جرّب منطق خرج رقمي يتحكم في LED افتراضي. هذه محاكاة سلوكية مبسطة وليست محاكاة كهربائية أو فيزيائية دقيقة.</p><div class="lab"><div class="board"><div class="row notice"><span>ARDUINO UNO • BOARD VIEW</span><span>SIMULATION</span></div><div class="arduino"><div class="usb"></div><div id="led" class="led"></div><div class="pinrow"></div></div><div style="text-align:center;color:var(--muted);font-size:12px">LED افتراضي على المخرج الرقمي 13</div></div><div class="glass controls"><h2>لوحة التحكّم</h2><label for="ledMode">حالة المخرج</label><select id="ledMode"><option value="blink">وميض متكرر (Blink)</option><option value="on">تشغيل مستمر (HIGH)</option><option value="off">إيقاف (LOW)</option></select><label for="speed">زمن كل مرحلة (ms)</label><input id="speed" type="range" min="100" max="2000" step="100" value="500"><div class="muted" id="speedVal">500 ms</div><div class="row"><button class="primary" id="runBtn">▶ تشغيل المحاكاة</button><button id="stopBtn">■ إيقاف</button></div><div class="output" id="serial">Serial Monitor ready…</div></div></div><div class="glass" style="margin-top:14px"><h3>الكود المقابل</h3><pre class="code" id="labCode">const int ledPin = 13;
@@ -62,6 +70,7 @@ void loop() {
 <section id="projects" class="section"><div class="eyebrow">BUILD • TEST • IMPROVE</div><h1>مشاريع من الصفر إلى الاحتراف</h1><p class="muted">ابدأ بمشروع صغير، ثم أضف إليه الاستشعار والتحكم الذكي.</p><div class="grid" id="projectGrid"></div><div class="glass project-details" id="projectDetails" hidden style="margin-top:15px"></div></section>
 <section id="quiz" class="section"><div class="eyebrow">KNOWLEDGE CHECK</div><h1>اختبر فهمك</h1><p class="muted">اختبار قصير من أسئلة أساسية. أجب ثم اضغط «تصحيح» لعرض النتيجة والتفسير.</p><div id="quizArea"></div><div class="row"><button class="primary" id="gradeQuiz">تصحيح الإجابات</button><button id="newQuiz">إعادة الاختبار</button></div><div class="glass" id="quizResult" aria-live="polite" style="margin-top:14px" hidden></div></section>
 </main><footer>ROBO LAB • تعلّم، ابنِ، اختبر، وابتكر — نسخة تجريبية تعليمية</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 'use strict';
 const STORAGE_KEY='robolab.progress.v4';

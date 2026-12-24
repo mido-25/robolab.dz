@@ -53,6 +53,14 @@ alter table public.quiz_attempts enable row level security;
 alter table public.saved_projects enable row level security;
 alter table public.notifications enable row level security;
 
+-- Explicit client grants; RLS remains the row-level security boundary.
+revoke all on table public.profiles, public.lesson_progress, public.quiz_attempts, public.saved_projects, public.notifications from anon, authenticated;
+grant select, insert, update, delete on table public.profiles to authenticated;
+grant select, insert, update, delete on table public.lesson_progress to authenticated;
+grant select, insert, delete on table public.quiz_attempts to authenticated;
+grant select, insert, delete on table public.saved_projects to authenticated;
+grant select, update on table public.notifications to authenticated;
+
 -- Profiles: each signed-in user can access only their own profile.
 drop policy if exists "profile_select_own" on public.profiles;
 create policy "profile_select_own" on public.profiles
@@ -126,6 +134,8 @@ begin
   return new;
 end;
 $$;
+
+revoke all on function public.handle_new_robolab_user() from public, anon, authenticated;
 
 drop trigger if exists on_robolab_auth_user_created on auth.users;
 create trigger on_robolab_auth_user_created

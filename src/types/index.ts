@@ -1,0 +1,1 @@
+export type Language='ar'|'en'; export type Lesson={id:string;category:'python'|'robotics';title:{ar:string;en:string};level:string;duration:string;description:{ar:string;en:string};explanation:{ar:string;en:string};example:string;exercise:{ar:string;en:string};quiz:{question:{ar:string;en:string};options:{ar:string[];en:string[]};answer:number}[]};

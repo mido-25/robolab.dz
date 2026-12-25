@@ -1,0 +1,82 @@
+{
+  "id": "rb-motors",
+  "category": "robotics",
+  "title": {
+    "ar": "المحركات والمشغلات",
+    "en": "Motors and actuators"
+  },
+  "level": "مبتدئ",
+  "duration": "9 min",
+  "description": {
+    "ar": "افهم كيف يحوّل الروبوت الأوامر إلى حركة.",
+    "en": "Understand how a robot turns commands into movement."
+  },
+  "explanation": {
+    "ar": "المشغل ينفذ فعلاً فيزيائياً. محرك DC يدير العجلات، ومحرك Servo يتحرك إلى زاوية محددة، ومحرك Stepper يتحرك بخطوات دقيقة.",
+    "en": "An actuator performs a physical action. A DC motor turns wheels, a servo moves to an angle, and a stepper motor moves in precise steps."
+  },
+  "example": "from time import sleep\\n# Conceptual command: set motor speed\\nmotor_speed = 120\\nprint('Speed:', motor_speed)",
+  "exercise": {
+    "ar": "اختر نوع المحرك المناسب لتوجيه ذراع إلى زاوية محددة، وعلّل اختيارك.",
+    "en": "Choose a motor type for moving a robot arm to a target angle and explain why."
+  },
+  "quiz": [
+    {
+      "question": {
+        "ar": "أي محرك شائع لتدوير عجلات سيارة روبوت؟",
+        "en": "Which motor commonly drives robot car wheels?"
+      },
+      "options": {
+        "ar": [
+          "DC",
+          "Servo فقط",
+          "لا شيء"
+        ],
+        "en": [
+          "DC",
+          "Servo only",
+          "None"
+        ]
+      },
+      "answer": 0
+    },
+    {
+      "question": {
+        "ar": "ما الذي يميّز Servo؟",
+        "en": "What is a servo known for?"
+      },
+      "options": {
+        "ar": [
+          "التحكم بالزاوية",
+          "قياس الضوء",
+          "إرسال Wi-Fi"
+        ],
+        "en": [
+          "Angle positioning",
+          "Measuring light",
+          "Sending Wi-Fi"
+        ]
+      },
+      "answer": 0
+    },
+    {
+      "question": {
+        "ar": "هل نوصل المحرك مباشرة بمخرج Arduino؟",
+        "en": "Should a motor be connected directly to an Arduino pin?"
+      },
+      "options": {
+        "ar": [
+          "نعم دائماً",
+          "لا، نستخدم دارة قيادة مناسبة",
+          "فقط دون بطارية"
+        ],
+        "en": [
+          "Always yes",
+          "No, use a suitable driver",
+          "Only without a battery"
+        ]
+      },
+      "answer": 1
+    }
+  ]
+}

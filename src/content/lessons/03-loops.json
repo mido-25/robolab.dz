@@ -1,0 +1,82 @@
+{
+  "id": "py-loops",
+  "category": "python",
+  "title": {
+    "ar": "الحلقات التكرارية",
+    "en": "Loops"
+  },
+  "level": "مبتدئ",
+  "duration": "10 min",
+  "description": {
+    "ar": "كرّر الأوامر دون كتابة السطر نفسه مرات عديدة.",
+    "en": "Repeat instructions without writing the same line many times."
+  },
+  "explanation": {
+    "ar": "تستخدم for للتكرار على عناصر أو نطاق أعداد، بينما while تستمر ما دام الشرط صحيحاً. انتبه إلى شرط الإيقاف في while.",
+    "en": "Use for to iterate over items or a range of numbers. while repeats as long as its condition is true; always ensure it can stop."
+  },
+  "example": "for step in range(1, 4):\\n    print('Step', step)",
+  "exercise": {
+    "ar": "استخدم for لطباعة الأعداد من 1 إلى 5.",
+    "en": "Use for to print the numbers from 1 to 5."
+  },
+  "quiz": [
+    {
+      "question": {
+        "ar": "أي حلقة مناسبة لتكرار عدد معلوم من المرات؟",
+        "en": "Which loop is useful for a known number of repetitions?"
+      },
+      "options": {
+        "ar": [
+          "for",
+          "if",
+          "def"
+        ],
+        "en": [
+          "for",
+          "if",
+          "def"
+        ]
+      },
+      "answer": 0
+    },
+    {
+      "question": {
+        "ar": "ماذا تنتج range(3)؟",
+        "en": "What does range(3) produce?"
+      },
+      "options": {
+        "ar": [
+          "1,2,3",
+          "0,1,2",
+          "0,1,2,3"
+        ],
+        "en": [
+          "1,2,3",
+          "0,1,2",
+          "0,1,2,3"
+        ]
+      },
+      "answer": 1
+    },
+    {
+      "question": {
+        "ar": "متى تستمر while؟",
+        "en": "When does while continue?"
+      },
+      "options": {
+        "ar": [
+          "دائماً",
+          "ما دام الشرط صحيحاً",
+          "مرة واحدة"
+        ],
+        "en": [
+          "Always",
+          "While its condition is true",
+          "Once"
+        ]
+      },
+      "answer": 1
+    }
+  ]
+}

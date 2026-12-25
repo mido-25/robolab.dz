@@ -1,0 +1,29 @@
+{
+  "id": "obstacle-avoidance",
+  "title": {
+    "ar": "روبوت تجنب العوائق",
+    "en": "Obstacle-avoiding robot"
+  },
+  "goal": {
+    "ar": "استخدام حساس مسافة لاتخاذ قرار بالتوقف أو تغيير الاتجاه عند الاقتراب من عائق.",
+    "en": "Use a distance sensor to decide when to stop or turn near an obstacle."
+  },
+  "concepts": [
+    "ultrasonic sensor",
+    "distance threshold",
+    "motor driver",
+    "decision logic"
+  ],
+  "steps": {
+    "ar": [
+      "اقرأ المسافة أمام الروبوت بحساس مناسب.",
+      "قارن المسافة بحد أمان محدد.",
+      "أوقف المحركات ثم اختر اتجاهاً آمناً قبل متابعة الحركة."
+    ],
+    "en": [
+      "Measure the distance ahead with a suitable sensor.",
+      "Compare it with a safe threshold.",
+      "Stop the motors, choose a clear direction, then continue."
+    ]
+  }
+}

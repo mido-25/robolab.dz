@@ -1,0 +1,82 @@
+{
+  "id": "py-variables",
+  "category": "python",
+  "title": {
+    "ar": "المتغيرات في Python",
+    "en": "Variables in Python"
+  },
+  "level": "مبتدئ",
+  "duration": "8 min",
+  "description": {
+    "ar": "تعلّم تخزين البيانات في أسماء واضحة واستخدامها في البرنامج.",
+    "en": "Learn to store data in named variables and use it in a program."
+  },
+  "explanation": {
+    "ar": "المتغير اسم يشير إلى قيمة. يمكن أن تكون القيمة نصاً أو عدداً أو قيمة منطقية. نستخدم علامة = لإسناد القيمة إلى المتغير.",
+    "en": "A variable is a name that refers to a value. Values can be strings, numbers or booleans. Use = to assign a value."
+  },
+  "example": "robot_name = 'Robo'\\nspeed = 3\\nprint(robot_name)\\nprint(speed)",
+  "exercise": {
+    "ar": "أنشئ متغيراً باسم distance وضع فيه العدد 12، ثم اطبع قيمته.",
+    "en": "Create a variable named distance, set it to 12, and print it."
+  },
+  "quiz": [
+    {
+      "question": {
+        "ar": "أي رمز نستخدم لإسناد قيمة؟",
+        "en": "Which symbol assigns a value?"
+      },
+      "options": {
+        "ar": [
+          "==",
+          "=",
+          ":"
+        ],
+        "en": [
+          "==",
+          "=",
+          ":"
+        ]
+      },
+      "answer": 1
+    },
+    {
+      "question": {
+        "ar": "ما نوع القيمة 'Robo'؟",
+        "en": "What type is 'Robo'?"
+      },
+      "options": {
+        "ar": [
+          "نص String",
+          "عدد Integer",
+          "قيمة منطقية"
+        ],
+        "en": [
+          "String",
+          "Integer",
+          "Boolean"
+        ]
+      },
+      "answer": 0
+    },
+    {
+      "question": {
+        "ar": "ما ناتج print(speed) إذا كانت speed = 5؟",
+        "en": "What does print(speed) show if speed = 5?"
+      },
+      "options": {
+        "ar": [
+          "speed",
+          "5",
+          "خطأ"
+        ],
+        "en": [
+          "speed",
+          "5",
+          "Error"
+        ]
+      },
+      "answer": 1
+    }
+  ]
+}

@@ -62,11 +62,7 @@
     {
       "question": {
         "ar": "من يقرأ إشارة الحساس ويتخذ قراراً؟",
-        "en": [
-          "Controller",
-          "Chassis",
-          "Battery"
-        ]
+        "en": "Who reads sensor signals and makes decisions?"
       },
       "answer": 0
     }

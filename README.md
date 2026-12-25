@@ -43,3 +43,11 @@ npm run preview
 - Pyodide يشغّل Python داخل المتصفح عبر WebAssembly.
 - التقدم والنقاط محفوظة محلياً في localStorage؛ لا توجد حسابات أو قاعدة بيانات سحابية.
 - لا توجد مفاتيح API أو خادم خلفي مطلوب.
+
+
+## بنية التطوير
+
+- `src/features/simulator` لمحاكي Canvas وBlockly.
+- `src/features/python-editor` لمحرر Python وPyodide.
+- `src/features/lessons` لعرض الدروس والاختبارات.
+- `src/content/lessons` و`src/content/projects` للمحتوى المنفصل بصيغة JSON.

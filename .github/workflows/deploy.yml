@@ -10,7 +10,7 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: robo-lab-pwa-${{ github.run_id }}
   cancel-in-progress: false
 jobs:
   build:

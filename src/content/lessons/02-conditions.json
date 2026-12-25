@@ -1,0 +1,82 @@
+{
+  "id": "py-conditions",
+  "category": "python",
+  "title": {
+    "ar": "الشروط واتخاذ القرار",
+    "en": "Conditions and decisions"
+  },
+  "level": "مبتدئ",
+  "duration": "10 min",
+  "description": {
+    "ar": "اجعل البرنامج يختار ما يفعله وفق شرط محدد.",
+    "en": "Make a program choose what to do based on a condition."
+  },
+  "explanation": {
+    "ar": "تسمح if بتنفيذ تعليمات عندما يكون الشرط صحيحاً، ويمكن استخدام else للحالة الأخرى. المسافات البادئة في Python تحدد كتلة التعليمات.",
+    "en": "The if statement runs instructions when a condition is true. else handles the alternative. Indentation defines code blocks in Python."
+  },
+  "example": "distance = 8\\nif distance < 10:\\n    print('Stop')\\nelse:\\n    print('Move')",
+  "exercise": {
+    "ar": "اكتب شرطاً يطبع 'Near' عندما تكون distance أصغر من 5، وإلا يطبع 'Clear'.",
+    "en": "Write a condition that prints 'Near' when distance is below 5, otherwise 'Clear'."
+  },
+  "quiz": [
+    {
+      "question": {
+        "ar": "ماذا تفعل if؟",
+        "en": "What does if do?"
+      },
+      "options": {
+        "ar": [
+          "تكرار",
+          "اختبار شرط",
+          "تعريف دالة"
+        ],
+        "en": [
+          "Repeat",
+          "Test a condition",
+          "Define a function"
+        ]
+      },
+      "answer": 1
+    },
+    {
+      "question": {
+        "ar": "ما الكلمة للحالة البديلة؟",
+        "en": "Which keyword handles the alternative?"
+      },
+      "options": {
+        "ar": [
+          "else",
+          "for",
+          "print"
+        ],
+        "en": [
+          "else",
+          "for",
+          "print"
+        ]
+      },
+      "answer": 0
+    },
+    {
+      "question": {
+        "ar": "ما ناتج شرط 3 < 5؟",
+        "en": "What is the result of 3 < 5?"
+      },
+      "options": {
+        "ar": [
+          "False",
+          "True",
+          "None"
+        ],
+        "en": [
+          "False",
+          "True",
+          "None"
+        ]
+      },
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "line-following",
+  "title": {
+    "ar": "روبوت تتبع الخط",
+    "en": "Line-following robot"
+  },
+  "goal": {
+    "ar": "برمجة سيارة روبوتية لتتبع مسار مرسوم باستخدام حساسات انعكاس الأشعة تحت الحمراء.",
+    "en": "Program a robot car to follow a marked path using infrared reflectance sensors."
+  },
+  "concepts": [
+    "IR sensors",
+    "threshold calibration",
+    "motor control",
+    "feedback loop"
+  ],
+  "steps": {
+    "ar": [
+      "اقرأ قيم الحساسات بعد معايرتها على الخط والسطح.",
+      "قارن القراءات لتحديد انحراف الروبوت عن المسار.",
+      "صحّح سرعة المحركين للحفاظ على اتجاه الحركة."
+    ],
+    "en": [
+      "Read calibrated sensor values on the line and floor.",
+      "Compare readings to estimate deviation from the path.",
+      "Adjust motor speeds to keep the robot on track."
+    ]
+  }
+}

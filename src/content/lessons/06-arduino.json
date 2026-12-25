@@ -1,0 +1,82 @@
+{
+  "id": "rb-arduino",
+  "category": "robotics",
+  "title": {
+    "ar": "المتحكم الدقيق وArduino",
+    "en": "Microcontrollers and Arduino"
+  },
+  "level": "مبتدئ",
+  "duration": "11 min",
+  "description": {
+    "ar": "تعرّف المتحكم الذي يربط الحساسات بالمشغلات وينفذ البرنامج.",
+    "en": "Meet the controller that connects sensors and actuators and runs the program."
+  },
+  "explanation": {
+    "ar": "المتحكم الدقيق شريحة قابلة للبرمجة تقرأ المداخل وتعالج البيانات وتتحكم بالمخارج. لوحة Arduino تسهّل التعلم عبر منافذ الطاقة والمداخل والمخارج الرقمية والتناظرية.",
+    "en": "A microcontroller is a programmable chip that reads inputs, processes data and controls outputs. Arduino boards make learning easier with power, digital and analog pins."
+  },
+  "example": "const int ledPin = 13;\\nvoid setup() { pinMode(ledPin, OUTPUT); }\\nvoid loop() { digitalWrite(ledPin, HIGH); delay(500); digitalWrite(ledPin, LOW); delay(500); }",
+  "exercise": {
+    "ar": "اشرح الفرق بين INPUT وOUTPUT في برنامج Arduino.",
+    "en": "Explain the difference between INPUT and OUTPUT in an Arduino sketch."
+  },
+  "quiz": [
+    {
+      "question": {
+        "ar": "أين يُنفّذ البرنامج؟",
+        "en": "Where does the program run?"
+      },
+      "options": {
+        "ar": [
+          "المتحكم الدقيق",
+          "العجلة",
+          "الحساس وحده"
+        ],
+        "en": [
+          "Microcontroller",
+          "Wheel",
+          "Sensor alone"
+        ]
+      },
+      "answer": 0
+    },
+    {
+      "question": {
+        "ar": "ماذا تعني OUTPUT؟",
+        "en": "What does OUTPUT mean?"
+      },
+      "options": {
+        "ar": [
+          "مدخل",
+          "مخرج",
+          "اتصال لاسلكي"
+        ],
+        "en": [
+          "Input",
+          "Output",
+          "Wireless link"
+        ]
+      },
+      "answer": 1
+    },
+    {
+      "question": {
+        "ar": "أي دالة تضبط اتجاه المنفذ؟",
+        "en": "Which function sets a pin's mode?"
+      },
+      "options": {
+        "ar": [
+          "pinMode",
+          "digitalRead",
+          "delay"
+        ],
+        "en": [
+          "pinMode",
+          "digitalRead",
+          "delay"
+        ]
+      },
+      "answer": 0
+    }
+  ]
+}

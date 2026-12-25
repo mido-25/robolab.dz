@@ -1,0 +1,74 @@
+{
+  "id": "rb-sensors",
+  "category": "robotics",
+  "title": {
+    "ar": "الحساسات: كيف يستشعر الروبوت؟",
+    "en": "Sensors: how robots sense"
+  },
+  "level": "مبتدئ",
+  "duration": "9 min",
+  "description": {
+    "ar": "تعرّف دور الحساسات في تحويل الظواهر إلى إشارات قابلة للقراءة.",
+    "en": "Discover how sensors turn physical phenomena into readable signals."
+  },
+  "explanation": {
+    "ar": "الحساس يقيس ظاهرة مثل الضوء أو المسافة أو الحرارة، ثم يرسل إشارة إلى المتحكم. يقرأ المتحكم الإشارة ويقرر الإجراء المناسب.",
+    "en": "A sensor measures light, distance or temperature and sends a signal to a controller. The controller reads it and decides what to do."
+  },
+  "example": "distance_cm = 7\\nif distance_cm < 10:\\n    print('Obstacle detected')",
+  "exercise": {
+    "ar": "اقترح حساساً مناسباً لاكتشاف عائق أمام سيارة روبوتية، واشرح السبب.",
+    "en": "Choose a suitable sensor to detect an obstacle in front of a robot car and explain why."
+  },
+  "quiz": [
+    {
+      "question": {
+        "ar": "ما وظيفة الحساس؟",
+        "en": "What is a sensor's job?"
+      },
+      "options": {
+        "ar": [
+          "قياس ظاهرة",
+          "تدوير العجلة مباشرة",
+          "تخزين البرنامج"
+        ],
+        "en": [
+          "Measure a phenomenon",
+          "Directly turn a wheel",
+          "Store the program"
+        ]
+      },
+      "answer": 0
+    },
+    {
+      "question": {
+        "ar": "أي حساس يقيس المسافة بالموجات الصوتية؟",
+        "en": "Which sensor measures distance using sound waves?"
+      },
+      "options": {
+        "ar": [
+          "LDR",
+          "HC-SR04",
+          "Servo"
+        ],
+        "en": [
+          "LDR",
+          "HC-SR04",
+          "Servo"
+        ]
+      },
+      "answer": 1
+    },
+    {
+      "question": {
+        "ar": "من يقرأ إشارة الحساس ويتخذ قراراً؟",
+        "en": [
+          "Controller",
+          "Chassis",
+          "Battery"
+        ]
+      },
+      "answer": 0
+    }
+  ]
+}
